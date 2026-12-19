@@ -260,7 +260,6 @@ Screenshots are stored in the evidence/task-3-gunicorn directory.
 | [Prometheus p95 latency query](evidence/task-3-gunicorn/prometheus-p95-latency-query-1.png) | Query used to calculate p95 request latency |
 | [Additional p95 latency query screenshot](evidence/task-3-gunicorn/prometheus-p95-latency-query-2.png) | Additional screenshot of the latency query |
 | [Prometheus targets overview](evidence/task-3-gunicorn/prometheus-targets.png) | Earlier Prometheus targets/metrics view; retained as historical supplementary evidence |
-| [Grafana alert management](evidence/task-3-gunicorn/grafana-alert-management.png) | Grafana alert-management interface; does not by itself establish that an alert rule was configured or firing |
 
 ### Logs and operational troubleshooting
 
